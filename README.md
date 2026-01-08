@@ -92,3 +92,4 @@ Private project
 ## 🤝 Contributing
 
 This is a private project. For questions or issues, please contact the project maintainer.
+# ArisTutor
