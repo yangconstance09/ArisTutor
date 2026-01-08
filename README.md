@@ -1,13 +1,13 @@
-# ArisTutor - Peer-to-Peer Academic Support Platform
+# ArisTutor
 
-A comprehensive peer-to-peer tutoring platform built with React, TypeScript, and Supabase.
+A peer-to-peer academic support platform where students can seamlessly switch between receiving help and providing it, built around a shared internal credit system.
 
 ## 🚀 Quick Start
 
 ### Prerequisites
 
 - Node.js 18+ and npm
-- Supabase account (or use the provided project)
+- Supabase account
 
 ### Installation
 
@@ -15,36 +15,35 @@ A comprehensive peer-to-peer tutoring platform built with React, TypeScript, and
 # Install dependencies
 npm install
 
-# Copy environment variables
+# Create environment file
 cp .env.example .env.local
 
-# Update .env.local with your Supabase credentials
-# VITE_SUPABASE_URL=https://your-project.supabase.co
+# Update .env.local with your credentials:
+# VITE_SUPABASE_URL=https://ldaqeniugiyvtyiphmih.supabase.co
 # VITE_SUPABASE_ANON_KEY=your-anon-key
+# VITE_STRIPE_PUBLISHABLE_KEY=your-stripe-key
 
 # Start development server
 npm run dev
 ```
 
-The app will be available at `http://localhost:3000`
+Visit `http://localhost:3000`
 
 ## 📁 Project Structure
 
 ```
-aris-tutor/
+ArisTutor/
 ├── src/
 │   ├── components/     # React components
-│   │   ├── ui/        # UI component library (Radix UI)
-│   │   └── ...        # Other components
-│   ├── pages/         # Page components
-│   ├── hooks/         # Custom React hooks
-│   ├── contexts/      # React contexts
-│   ├── services/      # API services
+│   ├── pages/          # Page components
+│   ├── hooks/          # Custom React hooks
+│   ├── services/       # API services
 │   ├── utils/          # Utility functions
-│   ├── types/          # TypeScript types
-│   └── constants/      # Constants
-├── public/             # Static assets
-└── docs/               # Documentation
+│   └── types/          # TypeScript types
+├── supabase/
+│   ├── functions/      # Edge Functions
+│   └── storage-setup.sql
+└── public/             # Static assets
 ```
 
 ## 🛠️ Available Scripts
@@ -55,41 +54,41 @@ aris-tutor/
 - `npm run lint` - Run ESLint
 - `npm run type-check` - TypeScript type checking
 
-## 📚 Documentation
-
-- [Requirements](./requirements.md) - Product requirements
-- [Technical Specification](./technical-specification.md) - Technical details
-- [Migration Guide](./migration-guide.md) - Figma to project migration
-- [Implementation Details](./implementation-details.md) - Feature implementation
-- [Setup Guide](./setup-guide.md) - Development environment setup
-
-## 🎨 Features
+## ✨ Features
 
 - ✅ User authentication (Supabase Auth)
 - ✅ Onboarding flow
 - ✅ Dashboard with dual mode (Student/Tutor)
+- ✅ Credit system with Stripe integration
+- ✅ File uploads (avatars, verification docs)
+- ✅ Password reset
 - ✅ Session management
 - ✅ Real-time notifications
-- ✅ Credit system
-- ⚠️ Video calls (UI ready, WebRTC pending)
-- ⚠️ Collaborative whiteboard (UI ready, integration pending)
-- ❌ Payment integration (planned)
-- ❌ File uploads (planned)
+- ⚠️ Video calls (WebRTC - pending Daily.co integration)
+- ⚠️ Collaborative whiteboard
 
 ## 🔧 Tech Stack
 
 - **Frontend**: React 18.3, TypeScript, Vite
-- **UI**: Tailwind CSS v4, Radix UI, Lucide Icons
-- **Backend**: Supabase (PostgreSQL, Auth, Storage, Realtime)
-- **State**: React Context API
-- **Routing**: React Router v6
-- **Notifications**: Sonner
+- **UI**: Tailwind CSS, Radix UI, Lucide Icons
+- **Backend**: Supabase (PostgreSQL, Auth, Storage, Edge Functions)
+- **Payment**: Stripe
+- **Deployment**: Vercel
+
+## 📚 Documentation
+
+- [Deploy to Production](./DEPLOY-TO-PRODUCTION.md) - Production deployment guide
+- [Deploy Edge Functions](./DEPLOY-EDGE-FUNCTIONS.md) - Supabase Edge Functions deployment
+- [Stripe Setup](./STRIPE-SETUP.md) - Stripe payment integration guide
+- [Requirements](./requirements.md) - Product requirements document
+- [Technical Specification](./technical-specification.md) - Technical architecture
+
+## 🌐 Deployment
+
+Deployed at: **https://aristutor.ca**
+
+See [DEPLOY-TO-PRODUCTION.md](./DEPLOY-TO-PRODUCTION.md) for deployment instructions.
 
 ## 📝 License
 
 Private project
-
-## 🤝 Contributing
-
-This is a private project. For questions or issues, please contact the project maintainer.
-# ArisTutor
